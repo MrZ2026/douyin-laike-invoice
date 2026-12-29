@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音来客平台补贴交票"
+  short_description: "核对来客平台补贴账单，确认开票口径，填写线上草稿并上传已开原票。"
+  default_prompt: "使用 $douyin-laike-invoice 核对本月抖音来客平台补贴账单，并按我确认的票种和税率保存发票草稿。"
